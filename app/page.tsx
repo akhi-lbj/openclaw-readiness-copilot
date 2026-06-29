@@ -1,0 +1,10 @@
+import React from "react";
+import LandingPage from "@/components/LandingPage";
+
+export default function Home() {
+  return (
+    <div className="flex-1 flex flex-col justify-center">
+      <LandingPage />
+    </div>
+  );
+}
